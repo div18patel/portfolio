@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Divya Kumar Patel | Lead Python Developer</title>
+<meta content="Divya Kumar Patel is a Lead Python Developer with 10+ years of experience in Python application engineering, backend and frontend development, cloud platforms, APIs, data processing, and enterprise modernization." name="description"/>
+<script>document.documentElement.className="js";</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#F6F4EF; --alt:#EEEBE3; --surface:#FFFFFF;
+  --ink:#0F1E2E; --ink-2:#56657A; --line:#DEDACF;
+  --navy:#0E2033; --navy-2:#163350; --navy-line:rgba(255,255,255,.11);
+  --accent:#2F5D8A; --accent-soft:#DCE6F0; --brass:#B38B4D; --brass-soft:#E9DCC4;
+  --on-dark:#EAEFF4; --on-dark-2:#9DB0C4;
+  --max:1220px; --gutter:clamp(20px,4vw,44px);
+  --serif:'Newsreader',Georgia,serif; --head:'Manrope',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+svg{display:block;max-width:100%}
+button{font:inherit;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+h1,h2,h3,h4{color:var(--ink);line-height:1.15}
+.serif{font-family:var(--serif);font-weight:500;letter-spacing:-.015em}
+.eyebrow{font-family:var(--head);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:4px;z-index:200}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.dark :focus-visible{outline-color:var(--brass)}
+
+/* progress bar */
+#progress{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--brass));z-index:120}
+
+/* NAV */
+header.site{position:sticky;top:0;z-index:100;background:rgba(246,244,239,.9);backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.site.scrolled{box-shadow:0 8px 24px -16px rgba(15,30,46,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.mono{width:40px;height:40px;border:1px solid var(--ink);display:grid;place-items:center;font-family:var(--serif);font-size:19px;font-weight:500;letter-spacing:.02em;transition:background .3s,color .3s}
+.brand:hover .mono{background:var(--ink);color:var(--bg)}
+.brand-t{display:flex;flex-direction:column;line-height:1.2}
+.brand-t b{font-family:var(--head);font-weight:800;font-size:14.5px;letter-spacing:.09em}
+.brand-t span{font-size:10.5px;letter-spacing:.2em;color:var(--ink-2);font-weight:500;margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a.l{font-size:14px;color:var(--ink-2);font-weight:500;position:relative;padding:6px 0;transition:color .25s}
+.nav-links a.l::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a.l:hover,.nav-links a.l.active{color:var(--ink)}
+.nav-links a.l:hover::after,.nav-links a.l.active::after{transform:scaleX(1)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;background:var(--ink);color:#fff;padding:10px 18px;border-radius:3px;transition:background .3s,transform .3s var(--ease)}
+.nav-cta:hover{background:var(--accent);transform:translateY(-1px)}
+.nav-cta svg{width:14px;height:14px}
+.menu-btn{display:none;background:none;border:1px solid var(--line);width:42px;height:42px;border-radius:4px;cursor:pointer;align-items:center;justify-content:center}
+.menu-btn svg{width:20px;height:20px}
+
+/* BUTTONS */
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-weight:600;font-size:14.5px;padding:15px 28px;border-radius:3px;border:1px solid transparent;cursor:pointer;overflow:hidden;isolation:isolate;transition:color .35s,border-color .35s,transform .35s var(--ease),box-shadow .35s}
+.btn svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:translateY(101%);transition:transform .4s var(--ease)}
+.btn:hover::before{transform:translateY(0)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary::before{background:var(--accent)}
+.btn-primary:hover{box-shadow:0 14px 26px -14px rgba(47,93,138,.7);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost::before{background:var(--ink)}
+.btn-ghost:hover{color:#fff}
+.dark .btn-primary{background:var(--brass);color:var(--navy)}
+.dark .btn-primary::before{background:#fff}
+.dark .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.dark .btn-ghost::before{background:#fff}
+.dark .btn-ghost:hover{color:var(--navy)}
+
+/* HERO */
+.hero{padding:clamp(48px,7vw,92px) 0 clamp(56px,7vw,96px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:72px 72px;opacity:.45;mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 10%,transparent 72%);-webkit-mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 10%,transparent 72%);pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,84px);align-items:center}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,5.4vw,70px);letter-spacing:-.028em;line-height:1.05;margin:24px 0 26px}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .intro{font-size:18px;color:#3d4d60;max-width:58ch}
+.hero .intro strong{color:var(--ink);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.hero-loc{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--ink-2)}
+.hero-loc svg{width:16px;height:16px;color:var(--brass)}
+
+/* glance card */
+.glance{position:relative;background:var(--navy);color:var(--on-dark);border-radius:6px;padding:clamp(26px,3vw,38px);overflow:hidden;box-shadow:0 30px 60px -30px rgba(14,32,51,.55);transition:transform .5s var(--ease),box-shadow .5s}
+.glance:hover{transform:translateY(-4px);box-shadow:0 40px 70px -30px rgba(14,32,51,.65)}
+.spot::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(179,139,77,.16),transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+.spot:hover::before{opacity:1}
+.glance .deco{position:absolute;right:-20px;top:-10px;width:260px;opacity:.9;pointer-events:none}
+.deco path,.deco rect,.deco circle{stroke-dasharray:600;stroke-dashoffset:600;animation:draw 2.6s var(--ease) .4s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.glance .lab{font-family:var(--head);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:700;display:flex;align-items:center;gap:10px}
+.glance .lab i{width:7px;height:7px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 0 rgba(179,139,77,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(179,139,77,0)}100%{box-shadow:0 0 0 0 rgba(179,139,77,0)}}
+.glance h3{font-family:var(--serif);font-weight:500;color:#fff;font-size:clamp(25px,2.6vw,32px);margin:16px 0 4px;letter-spacing:-.01em;position:relative}
+.glance .org{color:var(--on-dark-2);font-size:14.5px;position:relative}
+.glance dl{margin-top:26px;position:relative}
+.glance dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:13px 0;border-top:1px solid var(--navy-line);font-size:14px}
+.glance dt{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--on-dark-2);font-weight:600;padding-top:3px}
+.glance dd{color:var(--on-dark)}
+
+/* TRUST STRIP */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface);padding:26px 0}
+.strip-in{display:flex;align-items:center;gap:clamp(18px,3vw,44px);flex-wrap:wrap;justify-content:space-between}
+.strip .lab{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);font-weight:600}
+.strip .names{display:flex;flex-wrap:wrap;gap:10px clamp(20px,3vw,40px)}
+.strip .names span{font-family:var(--serif);font-size:19px;color:var(--ink-2);transition:color .3s,transform .3s var(--ease);cursor:default}
+.strip .names span:hover{color:var(--ink);transform:translateY(-2px)}
+
+/* SECTIONS */
+section{padding:clamp(72px,9vw,120px) 0}
+.sec-head{max-width:780px;margin-bottom:clamp(40px,5vw,64px)}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4vw,50px);letter-spacing:-.025em;margin-top:16px;line-height:1.08}
+.sec-head h2 em{font-style:italic;color:var(--accent)}
+.sec-head p{margin-top:18px;color:var(--ink-2);max-width:60ch}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);padding:0}
+.stat{padding:34px 28px 10px 0;border-right:1px solid var(--line);margin-right:28px}
+.stat:last-child{border-right:none;margin-right:0}
+.stat b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(46px,5.4vw,72px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
+.stat>span{display:block;margin-top:12px;font-size:13.5px;color:var(--ink-2);max-width:20ch}
+
+/* PROGRESSION */
+.prog{background:var(--navy);color:var(--on-dark);position:relative;overflow:hidden}
+.prog h2,.prog .sec-head h2{color:#fff}
+.prog .sec-head h2 em{color:var(--brass)}
+.prog .sec-head p{color:var(--on-dark-2)}
+.path{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.path::before,.path .fill{content:"";position:absolute;left:0;right:0;top:11px;height:1px;background:var(--navy-line)}
+.path .fill{right:auto;width:100%;background:linear-gradient(90deg,var(--accent),var(--brass));transform-origin:left;transform:scaleX(0);transition:transform 2s var(--ease) .2s}
+.path.in .fill{transform:scaleX(1)}
+.step{position:relative;padding:44px 20px 0 0}
+.step::before{content:"";position:absolute;left:0;top:5px;width:13px;height:13px;border-radius:50%;background:var(--navy);border:1px solid var(--on-dark-2);transition:background .35s,border-color .35s,transform .35s var(--ease)}
+.step:hover::before{background:var(--brass);border-color:var(--brass);transform:scale(1.35)}
+.step.now::before{background:var(--brass);border-color:var(--brass);box-shadow:0 0 0 6px rgba(179,139,77,.2)}
+.step .yr{font-family:var(--head);font-size:12px;letter-spacing:.16em;color:var(--brass);font-weight:700}
+.step h3{font-family:var(--serif);font-weight:500;font-size:21px;color:#fff;margin:8px 0 6px;line-height:1.2;transition:transform .35s var(--ease)}
+.step:hover h3{transform:translateX(4px)}
+.step p{font-size:13.5px;color:var(--on-dark-2);line-height:1.55}
+
+/* PROFILE */
+.profile{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,92px)}
+.profile .left{position:sticky;top:110px;align-self:start}
+.profile h2{font-family:var(--serif);font-weight:500;font-size:clamp(32px,4vw,50px);letter-spacing:-.025em;margin-top:16px;line-height:1.08}
+.profile h2 em{font-style:italic;color:var(--accent)}
+.prose p{color:#37485b;max-width:64ch}
+.prose p+p{margin-top:20px}
+.prose p:first-child{font-family:var(--serif);font-size:24px;line-height:1.45;color:var(--ink);letter-spacing:-.01em}
+.focus{margin-top:38px;display:grid;grid-template-columns:1fr 1fr;gap:0 30px;border-top:1px solid var(--line)}
+.focus li{display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line);font-size:14.5px;transition:padding .35s var(--ease),color .3s}
+.focus li::before{content:"";width:14px;height:1px;background:var(--brass);transition:width .35s var(--ease)}
+.focus li:hover{padding-left:6px;color:var(--accent)}
+.focus li:hover::before{width:24px}
+
+/* EXPERIENCE */
+.xp{background:var(--alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.xp-grid{display:grid;grid-template-columns:330px 1fr;gap:clamp(24px,4vw,56px);align-items:start}
+.tabs{display:flex;flex-direction:column;position:sticky;top:104px}
+.tab{position:relative;text-align:left;background:none;border:none;border-top:1px solid var(--line);padding:22px 20px 22px 22px;cursor:pointer;transition:background .3s,padding .35s var(--ease)}
+.tab:last-child{border-bottom:1px solid var(--line)}
+.tab::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--brass);transform:scaleY(0);transform-origin:top;transition:transform .4s var(--ease)}
+.tab .t-co{font-family:var(--serif);font-size:22px;line-height:1.2;letter-spacing:-.01em;color:var(--ink-2);transition:color .3s;display:block}
+.tab .t-d{display:block;font-size:12.5px;color:var(--ink-2);margin-top:5px;letter-spacing:.02em}
+.tab:hover{background:rgba(255,255,255,.55);padding-left:28px}
+.tab:hover .t-co{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--surface);padding-left:28px}
+.tab[aria-selected="true"]::before{transform:scaleY(1)}
+.tab[aria-selected="true"] .t-co{color:var(--ink)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:clamp(28px,4vw,52px);box-shadow:0 24px 50px -34px rgba(15,30,46,.35);animation:panelIn .6s var(--ease)}
+.panel[hidden]{display:none}
+@keyframes panelIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.panel .meta{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:22px}
+.chip{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--brass);color:#8a6a35;padding:5px 11px;border-radius:999px;background:rgba(179,139,77,.07)}
+.now-chip{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:var(--accent)}
+.now-chip i{width:7px;height:7px;border-radius:50%;background:var(--accent);animation:pulseb 2.4s infinite}
+@keyframes pulseb{70%{box-shadow:0 0 0 9px rgba(47,93,138,0)}0%{box-shadow:0 0 0 0 rgba(47,93,138,.5)}100%{box-shadow:0 0 0 0 rgba(47,93,138,0)}}
+.panel h3{font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.02em}
+.panel .role{font-family:var(--head);font-weight:600;color:var(--accent);margin-top:8px;font-size:17px}
+.panel .when{color:var(--ink-2);font-size:14px;margin-top:4px}
+.panel .desc{margin-top:22px;color:#37485b;max-width:64ch;font-size:17px}
+.panel h4{margin:32px 0 6px;font-family:var(--head);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);font-weight:700}
+.resp{display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.resp li{position:relative;padding:12px 0 12px 24px;border-top:1px solid var(--line);font-size:14.5px;color:#46566a;transition:color .3s,padding .35s var(--ease)}
+.resp li::before{content:"";position:absolute;left:0;top:23px;width:10px;height:1px;background:var(--brass);transition:width .35s var(--ease)}
+.resp li:hover{color:var(--ink);padding-left:30px}
+.resp li:hover::before{width:20px}
+.themes{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.themes span{font-size:13px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);background:var(--bg);transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.themes span:hover{background:var(--accent);color:#fff;border-color:var(--accent);transform:translateY(-2px)}
+
+/* EXPERTISE */
+.ex-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.ex{position:relative;background:var(--bg);padding:36px 30px 40px;overflow:hidden;transition:background .4s,transform .4s var(--ease)}
+.ex::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease)}
+.ex:hover{background:var(--surface)}
+.ex:hover::after{transform:scaleX(1)}
+.ex .n{font-family:var(--serif);font-style:italic;font-size:34px;color:var(--brass);line-height:1}
+.ex h3{font-family:var(--head);font-size:18px;font-weight:700;margin:14px 0 18px;letter-spacing:-.005em}
+.ex li{font-size:14.5px;color:var(--ink-2);padding:7px 0;border-top:1px dashed var(--line);transition:color .3s,padding .3s var(--ease)}
+.ex li:first-child{border-top:none}
+.ex:hover li{color:#2d3d50}
+.ex li:hover{color:var(--accent);padding-left:6px}
+.note{margin-top:20px;font-size:13px;color:var(--ink-2)}
+
+/* INDUSTRIES */
+.ind-sec{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ind-row{display:flex;gap:0;border-top:1px solid var(--ink);min-height:300px}
+.ind{flex:1;position:relative;padding:30px 24px 32px;border-right:1px solid var(--line);overflow:hidden;cursor:default;transition:flex .6s var(--ease),background .4s}
+.ind:last-child{border-right:none}
+.ind svg{width:32px;height:32px;color:var(--accent);margin-bottom:24px;transition:color .4s,transform .5s var(--ease)}
+.ind .k{font-family:var(--serif);font-style:italic;color:var(--brass);font-size:15px}
+.ind h3{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:-.015em;margin:6px 0 12px;line-height:1.15}
+.ind p{font-size:14.5px;color:var(--ink-2);line-height:1.6;max-width:30ch}
+.ind-row:hover .ind{flex:.8}
+.ind-row .ind:hover{flex:1.5;background:var(--navy)}
+.ind:hover h3{color:#fff}
+.ind:hover p{color:var(--on-dark-2)}
+.ind:hover svg{color:var(--brass);transform:translateY(-4px)}
+
+/* APPROACH */
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(32px,6vw,90px)}
+.app{display:grid;grid-template-columns:56px 1fr;padding:34px 0 38px;border-top:1px solid var(--line);transition:border-color .4s}
+.app:hover{border-top-color:var(--brass)}
+.app .n{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--brass);line-height:1}
+.app h3{font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:-.015em;margin-bottom:10px;transition:color .3s}
+.app:hover h3{color:var(--accent)}
+.app p{color:var(--ink-2);font-size:15.5px;max-width:46ch}
+
+/* EDUCATION */
+.edu-sec{padding:clamp(48px,6vw,80px) 0;border-top:1px solid var(--line)}
+.edu{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,6vw,92px);align-items:center}
+.edu h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.2vw,40px);letter-spacing:-.02em;margin-top:14px}
+.edu-card{border-top:1px solid var(--ink);padding-top:22px}
+.edu-card h3{font-family:var(--serif);font-weight:500;font-size:28px}
+.edu-card p{color:var(--ink-2);margin-top:4px}
+.edu-card .w{margin-top:12px;font-family:var(--head);font-weight:600;color:var(--accent);font-size:15px}
+
+/* CONTACT */
+.contact{background:var(--navy);color:var(--on-dark);position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--navy-line) 1px,transparent 1px),linear-gradient(90deg,var(--navy-line) 1px,transparent 1px);background-size:72px 72px;opacity:.5;mask-image:radial-gradient(ellipse 60% 70% at 85% 10%,#000,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 60% 70% at 85% 10%,#000,transparent 70%);pointer-events:none}
+.contact .wrap{position:relative}
+.ct-head{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,80px);align-items:end}
+.contact h2{font-family:var(--serif);font-weight:500;color:#fff;font-size:clamp(46px,7.4vw,100px);letter-spacing:-.035em;line-height:.98;margin-top:20px}
+.contact h2 em{font-style:italic;color:var(--brass)}
+.ct-head .lead{color:var(--on-dark-2);max-width:46ch;font-size:17px;padding-bottom:10px}
+.ct-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(40px,5vw,68px)}
+.ct-card{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-areas:"ico arr" "txt txt";align-content:start;min-height:260px;padding:28px;background:rgba(255,255,255,.035);border:1px solid var(--navy-line);border-radius:6px;overflow:hidden;color:var(--on-dark);transition:transform .45s var(--ease),border-color .35s,background .35s,box-shadow .45s}
+.ct-card>*{position:relative}
+.ct-card:hover{transform:translateY(-6px);border-color:var(--brass);background:rgba(255,255,255,.06);box-shadow:0 26px 40px -28px rgba(0,0,0,.6)}
+.ct-card .ico{grid-area:ico;width:48px;height:48px;border-radius:50%;border:1px solid rgba(179,139,77,.55);display:grid;place-items:center;color:var(--brass);transition:background .35s,color .35s,transform .45s var(--ease)}
+.ct-card .ico svg{width:20px;height:20px}
+.ct-card:hover .ico{background:var(--brass);color:var(--navy);transform:rotate(-8deg)}
+.ct-card .arr{grid-area:arr;width:36px;height:36px;display:grid;place-items:center;color:var(--on-dark-2);transition:color .3s,transform .45s var(--ease)}
+.ct-card .arr svg{width:20px;height:20px}
+.ct-card:hover .arr{color:var(--brass);transform:translate(4px,-4px)}
+.ct-card .txt{grid-area:txt;margin-top:68px;min-width:0}
+.ct-card .lbl{display:block;font-family:var(--head);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.ct-card .val{display:block;font-family:var(--serif);font-size:clamp(21px,2vw,25px);line-height:1.25;color:#fff;margin-top:10px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.ct-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 28px;margin-top:clamp(36px,4vw,52px);padding-top:26px;border-top:1px solid var(--navy-line)}
+.ct-foot .who{font-size:14px;color:var(--on-dark-2)}
+.ct-foot .who b{display:block;font-family:var(--serif);font-weight:500;font-size:22px;color:#fff;margin-bottom:2px}
+.ct-foot .loc{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--on-dark-2)}
+.ct-foot .loc svg{width:16px;height:16px;color:var(--brass)}
+@media (max-width:980px){
+  .ct-head{grid-template-columns:1fr}
+  .ct-head .lead{padding-bottom:0}
+  .ct-cards{grid-template-columns:1fr;gap:14px}
+  .ct-card{grid-template-columns:48px 1fr auto;grid-template-areas:"ico txt arr";align-items:center;align-content:normal;column-gap:18px;min-height:0;padding:22px}
+  .ct-card .txt{margin-top:0}
+  .ct-card:hover{transform:translateY(-3px)}
+}
+@media (max-width:480px){
+  .ct-card{padding:18px;column-gap:14px;grid-template-columns:42px 1fr 24px}
+  .ct-card .ico{width:42px;height:42px}
+  .ct-card .arr{width:24px;height:24px}
+  .ct-card .val{font-size:19px}
+  .ct-foot{flex-direction:column;align-items:flex-start}
+}
+
+/* FOOTER */
+footer{background:#0A1826;color:var(--on-dark-2);padding:44px 0 32px}
+.foot{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px}
+.foot b{font-family:var(--head);font-weight:800;color:#fff;letter-spacing:.09em;font-size:14px}
+.foot .sub{font-size:13px;margin-top:4px}
+.foot h4{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#7F93A8;margin-bottom:12px;font-weight:700}
+.foot ul{display:flex;flex-wrap:wrap;gap:8px 22px}
+.foot a{font-size:13.5px;transition:color .3s}
+.foot a:hover{color:var(--brass)}
+.copy{margin-top:32px;padding-top:20px;border-top:1px solid var(--navy-line);font-size:12.5px}
+
+/* REVEAL */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .deco path,.deco rect,.deco circle{stroke-dashoffset:0}
+  .path .fill{transform:scaleX(1)}
+}
+
+/* RESPONSIVE */
+@media (max-width:1100px){
+  .nav-links{gap:22px}
+  .xp-grid{grid-template-columns:280px 1fr}
+  .ind-row{flex-wrap:wrap}
+  .ind{flex:1 1 33%;min-height:240px;border-bottom:1px solid var(--line)}
+  .ind-row:hover .ind,.ind-row .ind:hover{flex:1 1 33%}
+}
+@media (max-width:980px){
+  .menu-btn{display:inline-flex}
+  .nav-links{position:absolute;top:74px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:6px var(--gutter) 22px;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a.l{width:100%;padding:15px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .nav-links a.l::after{display:none}
+  .nav-cta{margin-top:16px}
+  .hero-grid,.profile,.edu{grid-template-columns:1fr}
+  .profile .left{position:static}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding-bottom:26px;border-bottom:1px solid var(--line)}
+  .stat:nth-child(2){border-right:none;margin-right:0}
+  .path{grid-template-columns:1fr;gap:0}
+  .path::before,.path .fill{left:6px;right:auto;top:0;bottom:0;width:1px;height:auto}
+  .path .fill{transform-origin:top;transform:scaleY(0)}
+  .path.in .fill{transform:scaleY(1)}
+  .step{padding:0 0 34px 38px}
+  .step::before{top:4px}
+  .xp-grid{grid-template-columns:1fr}
+  .tabs{position:static;flex-direction:row;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:thin}
+  .tab{flex:0 0 auto;border-top:none;border-bottom:1px solid var(--line);padding:16px 22px}
+  .tab:last-child{border-bottom:1px solid var(--line)}
+  .tab::before{top:auto;left:0;right:0;bottom:0;width:auto;height:3px;transform:scaleX(0);transform-origin:left}
+  .tab[aria-selected="true"]::before{transform:scaleX(1)}
+  .tab:hover,.tab[aria-selected="true"]{padding-left:22px}
+  .ex-grid{grid-template-columns:1fr 1fr}
+  .app-grid{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  body{font-size:16px}
+  .ex-grid,.resp,.focus{grid-template-columns:1fr}
+  .ind{flex:1 1 50%}
+  .ind-row:hover .ind,.ind-row .ind:hover{flex:1 1 50%}
+  .foot{grid-template-columns:1fr}
+  .stat b{font-size:46px}
+}
+@media (max-width:440px){
+  .ind{flex:1 1 100%}
+  .ind-row:hover .ind,.ind-row .ind:hover{flex:1 1 100%}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .brand-t b{font-size:13px}
+  .stats{grid-template-columns:1fr}
+  .stat{border-right:none;margin-right:0}
+}
+
+/* MOBILE CONSISTENCY */
+@media (max-width:700px){
+  :root{--gutter:20px}
+  section{padding:60px 0}
+  .sec-head{margin-bottom:32px}
+  .sec-head h2,.profile h2{font-size:clamp(30px,8.4vw,38px)}
+  .hero h1{font-size:clamp(34px,9.6vw,44px)}
+  .hero .intro{font-size:16.5px}
+  .prose p:first-child{font-size:20px}
+  .glance .deco{width:170px;opacity:.35}
+  .strip .names span{font-size:17px}
+  .panel{padding:24px 20px}
+  .panel h3{font-size:30px}
+  .tab .t-co{font-size:19px}
+  .ex{padding:28px 22px 30px}
+  .ind{min-height:0;padding:24px 20px 26px}
+  .app{grid-template-columns:44px 1fr;padding:26px 0 30px}
+  .app h3{font-size:23px}
+  .edu-card h3{font-size:24px}
+  .foot{gap:26px}
+}
+@media (max-width:380px){
+  .brand-t span{letter-spacing:.14em}
+  .mono{width:36px;height:36px}
+  .stat b{font-size:42px}
+}
+
+/* --- Editorial light-theme refinement --- */
+.hero-redesign{padding-top:clamp(58px,7vw,96px)!important;padding-bottom:clamp(64px,8vw,104px)!important;background:linear-gradient(115deg,#FAF9F6 0%,#F5F6F4 58%,#EEF2F4 100%)}
+.hero-redesign::before{opacity:.16;background-size:88px 88px;mask-image:linear-gradient(90deg,transparent 5%,#000 100%);-webkit-mask-image:linear-gradient(90deg,transparent 5%,#000 100%)}
+.hero-redesign .hero-grid{grid-template-columns:minmax(0,1fr);gap:0}
+.hero-copy{max-width:920px}
+.hero-redesign h1{max-width:17ch}
+.hero-redesign .intro{max-width:68ch}
+.hero-name{font-family:var(--head);font-size:12px;letter-spacing:.2em;font-weight:800;color:var(--ink-2);margin-top:30px}
+.hero-redesign h1{font-family:var(--head);font-weight:700;font-size:clamp(38px,4.8vw,64px);line-height:1.08;letter-spacing:-.055em;margin:16px 0 22px;max-width:14ch}
+.hero-redesign h1 em{font-family:var(--serif);font-weight:500;letter-spacing:-.025em}
+.hero-redesign .intro{font-size:16.5px;line-height:1.8;max-width:57ch;color:#526174}
+.hero-redesign .eyebrow{color:var(--accent);letter-spacing:.14em}
+.hero-dot{color:var(--brass)}
+.hero-meta{display:flex;align-items:center;flex-wrap:wrap;gap:13px;margin-top:28px;color:var(--ink-2);font-size:13px}
+.hero-meta span:first-child{display:flex;align-items:center;gap:8px}
+.hero-meta svg{width:15px;height:15px;color:var(--brass)}
+.hero-meta a{color:var(--accent);font-weight:600}
+.meta-sep{width:3px;height:3px;background:#AAB3BC;border-radius:50%}
+/* Keep the site unmistakably light-themed, including the former dark feature bands. */
+.prog{background:#EDF1F3;color:var(--ink);border-top:1px solid #DCE2E5;border-bottom:1px solid #DCE2E5}
+.prog h2,.prog .sec-head h2{color:var(--ink)}
+.prog .sec-head h2 em{color:var(--accent)}
+.prog .sec-head p{color:var(--ink-2)}
+.path::before{background:#D1D9DF}
+.path .fill{background:linear-gradient(90deg,#8FA7BC,#587C9D)}
+.step::before{background:#EDF1F3;border-color:#8C9AA8}
+.step.now::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 6px rgba(88,124,157,.13)}
+.step .yr{color:var(--accent)}
+.step h3{color:var(--ink)}
+.step p{color:var(--ink-2)}
+.contact{background:#E9EEF1;color:var(--ink);border-top:1px solid #D8E0E5}
+.contact::before{background-image:linear-gradient(#D8E0E5 1px,transparent 1px),linear-gradient(90deg,#D8E0E5 1px,transparent 1px);opacity:.45}
+.contact h2{color:var(--ink)}
+.contact h2 em{color:var(--accent)}
+.contact .eyebrow{color:var(--accent)}
+.ct-head .lead{color:#596B7D}
+.ct-card{background:rgba(255,255,255,.78);border-color:#D4DDE3;color:var(--ink)}
+.ct-card:hover{background:#fff;border-color:var(--accent);box-shadow:0 20px 40px -30px rgba(20,42,62,.3)}
+.ct-card .ico{border-color:#B8C7D3;color:var(--accent)}
+.ct-card:hover .ico{background:var(--accent);color:#fff}
+.ct-card .arr{color:#7D8B99}
+.ct-card:hover .arr{color:var(--accent)}
+.ct-card .lbl{color:var(--accent)}
+.ct-card .val{color:var(--ink)}
+.ct-foot{border-top-color:#D1DCE3}
+.ct-foot .who{color:#667789}
+.ct-foot .who b{color:var(--ink)}
+.ct-foot .loc{color:#667789}
+.ct-foot .loc svg{color:var(--accent)}
+footer{background:#E1E7EA;color:#5F6F7E;border-top:1px solid #D1D9DF}
+.foot b{color:var(--ink)}
+.foot h4{color:#687B8D}
+.foot a:hover{color:var(--accent)}
+.copy{border-top-color:#CBD5DC}
+@media(max-width:980px){
+}
+@media(max-width:700px){
+ .hero-redesign{padding-top:46px!important}
+ .hero-redesign h1{font-size:clamp(36px,10vw,48px);max-width:16ch}
+ .hero-name{margin-top:23px}
+}
+
+</style>
+</head>
+<body>
+<div aria-hidden="true" id="progress"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site" id="siteHeader">
+<div class="wrap nav">
+<a aria-label="Divya Kumar Patel, home" class="brand" href="#top">
+<span aria-hidden="true" class="mono">DP</span>
+<span class="brand-t"><b>DIVYA KUMAR PATEL</b><span>LEAD PYTHON DEVELOPER</span></span>
+</a>
+<button aria-controls="navLinks" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn">
+<svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+<nav aria-label="Primary" class="nav-links" id="navLinks">
+<a class="l" href="#overview">Overview</a>
+<a class="l" href="#expertise">Expertise</a>
+<a class="l" href="#experience">Experience</a>
+<a class="l" href="#industries">Industries</a>
+<a class="l" href="#about">About</a>
+<a class="l" href="#contact">Contact</a>
+<a class="nav-cta" href="http://www.linkedin.com/in/dkr-patel-14571a422" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.54h.06c.53-1 1.82-2.04 3.75-2.04 4 0 4.74 2.63 4.74 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4V9.75Z"></path></svg>
+        LinkedIn
+      </a>
+</nav>
+</div>
+</header>
+<main id="main">
+<!-- HERO -->
+<section class="hero hero-redesign" id="top">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow reveal">Lead Python Developer <span class="hero-dot">·</span> Backend Engineering</p>
+<p class="hero-name reveal" style="--d:.04s">DIVYA KUMAR PATEL</p>
+<h1 class="reveal" style="--d:.08s">Engineering <em>enterprise software</em> across complex business domains.</h1>
+<p class="intro reveal" style="--d:.16s">Lead Python Developer with 10+ years of experience building and modernizing enterprise applications. Specializes in Python backend engineering, REST APIs, microservices, cloud-based solutions, data processing, and full-stack application development across pharmaceutical, financial services, healthcare, aviation, and retail domains.</p>
+<div class="hero-actions reveal" style="--d:.24s">
+<a class="btn btn-primary" href="#experience">Explore Experience
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-ghost" href="#contact">Get In Touch
+          <svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+<div class="hero-meta reveal" style="--d:.3s">
+<span><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Hagerstown, Maryland, USA</span>
+<span aria-hidden="true" class="meta-sep"></span>
+<a href="http://www.linkedin.com/in/dkr-patel-14571a422" rel="noopener noreferrer" target="_blank">LinkedIn Profile ↗</a>
+</div>
+</div>
+</div>
+</section>
+<!-- TRUST STRIP -->
+<div aria-label="Organizations worked with" class="strip">
+<div class="wrap strip-in">
+<span class="lab">Selected client engagements</span>
+<div class="names">
+<span>Cumberland Pharmaceuticals</span><span>EverBank</span><span>Hennepin Healthcare</span><span>Spirit Airlines</span><span>Costco</span>
+</div>
+</div>
+</div>
+<!-- STATS -->
+<section class="overview-stats" id="overview" style="padding-bottom:0">
+<div class="wrap">
+<div class="stats">
+<div class="stat reveal"><b><span class="cnt" data-count="10" data-suffix="+">10+</span></b><span>Years of professional software engineering</span></div>
+<div class="stat reveal" style="--d:.08s"><b><span class="cnt" data-count="5">5</span></b><span>Client engagements across enterprise environments</span></div>
+<div class="stat reveal" style="--d:.16s"><b><span class="cnt" data-count="5">5</span></b><span>Industry domains represented in his experience</span></div>
+</div>
+</div>
+</section>
+<!-- PROFILE -->
+<section>
+<div class="wrap profile">
+<div class="left reveal">
+<p class="eyebrow">Professional Overview</p>
+<h2>A career built around <em>engineering reliable software.</em></h2>
+</div>
+<div class="prose reveal" style="--d:.1s">
+<p>Divya Kumar Patel is a Lead Python Developer with more than 10 years of software development experience spanning backend and frontend engineering, cloud technologies, API development, data processing, and enterprise application modernization.</p>
+<p>His core engineering work includes building scalable applications and services with Python, Django, Flask, FastAPI, REST APIs, SQLAlchemy, Pydantic, asynchronous processing, Celery, Redis, and microservices. He has worked with relational and NoSQL data stores, developed integrations between enterprise systems, and supported applications through testing, deployment, monitoring, and production troubleshooting.</p>
+<p>His experience includes cloud-based solutions across AWS, Azure, and Google Cloud, along with containerized application delivery using Docker and Kubernetes. He has also worked across data engineering, reporting, frontend development, application security, and observability.</p>
+<p>Across pharmaceutical, banking, healthcare, aviation, and retail environments, he has collaborated with business stakeholders, analysts, QA teams, architects, and developers to translate business requirements into maintainable software solutions.</p>
+<ul aria-label="Areas of focus" class="focus">
+<li>Python application and backend development</li><li>REST APIs, GraphQL, and microservices</li><li>Cloud application development: AWS, Azure, and GCP</li><li>Data engineering, ETL, and reporting</li><li>Frontend development with React and Angular</li><li>Containerization and CI/CD delivery</li><li>Application security and observability</li><li>Technical design, code reviews, and Agile delivery</li>
+</ul></div>
+</div>
+</section>
+<!-- PROGRESSION -->
+<section aria-labelledby="progTitle" class="prog">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Career Progression</p>
+<h2 id="progTitle">10+ years of software engineering across <em>five industries.</em></h2>
+<p>A chronological view of the client engagements and roles that have shaped this career.</p>
+</div>
+<div class="path" id="path">
+<span aria-hidden="true" class="fill"></span>
+<div class="step reveal"><span class="yr">2016</span><h3>Python Developer</h3><p>Costco<br/>Retail</p></div>
+<div class="step reveal" style="--d:.1s"><span class="yr">2018</span><h3>Python Developer II</h3><p>Spirit Airlines<br/>Aviation</p></div>
+<div class="step reveal" style="--d:.2s"><span class="yr">2020</span><h3>Senior Python Engineer</h3><p>Hennepin Healthcare<br/>Healthcare</p></div>
+<div class="step reveal" style="--d:.3s"><span class="yr">2022</span><h3>Senior Python Developer</h3><p>EverBank<br/>Banking &amp; Financial Services</p></div>
+<div class="step now reveal" style="--d:.4s"><span class="yr">2024 – NOW</span><h3>Lead Python Developer</h3><p>Cumberland Pharmaceuticals<br/>Pharmaceutical</p></div>
+</div>
+</div>
+</section>
+<!-- EXPERIENCE -->
+<section class="xp" id="experience">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Professional Experience</p>
+<h2>Where the work <em>happened.</em></h2>
+<p>Select an organization to see the role, responsibilities, and the themes of the engineering work.</p>
+</div>
+<div class="xp-grid reveal">
+<div aria-label="Employment history" aria-orientation="vertical" class="tabs" id="tabs" role="tablist">
+<button aria-controls="panel-0" aria-selected="true" class="tab" id="tab-0" role="tab"><span class="t-co">Cumberland Pharmaceuticals</span><span class="t-d">Aug 2024 – Present</span></button>
+<button aria-controls="panel-1" aria-selected="false" class="tab" id="tab-1" role="tab" tabindex="-1"><span class="t-co">EverBank</span><span class="t-d">Jan 2022 – Jul 2024</span></button>
+<button aria-controls="panel-2" aria-selected="false" class="tab" id="tab-2" role="tab" tabindex="-1"><span class="t-co">Hennepin Healthcare</span><span class="t-d">Sep 2020 – Dec 2021</span></button>
+<button aria-controls="panel-3" aria-selected="false" class="tab" id="tab-3" role="tab" tabindex="-1"><span class="t-co">Spirit Airlines</span><span class="t-d">Mar 2018 – Aug 2020</span></button>
+<button aria-controls="panel-4" aria-selected="false" class="tab" id="tab-4" role="tab" tabindex="-1"><span class="t-co">Costco</span><span class="t-d">Oct 2016 – Feb 2018</span></button>
+</div>
+<div id="panels">
+<article aria-labelledby="tab-0" class="panel" id="panel-0" role="tabpanel" tabindex="0">
+<div class="meta"><span class="now-chip"><i></i>Current role</span><span class="chip">Pharmaceutical</span></div>
+<h3>Cumberland Pharmaceuticals</h3>
+<p class="role">Lead Python Developer</p>
+<p class="when">August 2024 – Present · Nashville, Tennessee</p>
+<p class="desc">Leading Python application development and cloud-based engineering initiatives supporting pharmaceutical data, business workflows, integrations, and AI-assisted information processing.</p>
+<h4>Responsibilities</h4>
+<ul class="resp"><li>Led development of Python applications supporting pharmaceutical business processes, coordinating technical design, API development, database changes, testing, code reviews, and production releases.</li><li>Built cloud-based Python services on AWS, working across API design, database integration, automated testing, containerization, deployment, and production troubleshooting.</li><li>Designed backend workflows using Django, PostgreSQL, Redis, REST APIs, and Celery to support pharmaceutical data management and recurring business processes.</li><li>Developed background processing jobs with Celery, Redis, and RabbitMQ for scheduled data processing and notifications.</li><li>Implemented data validation using Pydantic, Pandas, SQL, and PostgreSQL to identify incomplete or inconsistent information before downstream processing.</li><li>Contributed to application modernization by decomposing larger Python applications into FastAPI microservices with Docker, Kubernetes, REST APIs, and PostgreSQL.</li><li>Implemented CI/CD pipelines using GitHub Actions, Jenkins, Git, Docker, Terraform, and AWS deployment services, including automated testing and release validation.</li><li>Developed reporting datasets using SQL, Pandas, AWS S3, and Redshift, and worked with Kafka and RabbitMQ for event-driven application processing.</li><li>Built AI-assisted document processing and information retrieval workflows using NLP, LangChain, LLMs, embeddings, OpenAI APIs, RAG, vector search, and FastAPI.</li></ul>
+<h4>Contribution themes</h4>
+<div class="themes"><span>Python · Django · FastAPI</span><span>AWS · Docker · Kubernetes</span><span>PostgreSQL · Redis · Celery</span><span>LangChain · LLM · RAG</span></div>
+</article>
+<article aria-labelledby="tab-1" class="panel" hidden="" id="panel-1" role="tabpanel" tabindex="0">
+<div class="meta"><span class="chip">Banking &amp; Financial Services</span></div>
+<h3>EverBank</h3>
+<p class="role">Senior Python Developer</p>
+<p class="when">January 2022 – July 2024 · Jacksonville, Florida</p>
+<p class="desc">Built backend services and APIs for digital banking workflows, transaction processing, reconciliation, secure access, and enterprise application delivery.</p>
+<h4>Responsibilities</h4>
+<ul class="resp"><li>Developed Python and Node.js backend services for digital banking features covering customer accounts, transaction history, payment activity, and service requests through REST APIs.</li><li>Worked with business analysts and banking operations teams to translate account servicing and payment requirements into API, database, and backend enhancements.</li><li>Implemented transaction reconciliation jobs using Python, Pandas, SQL, MongoDB, and scheduled processing to identify mismatches across banking records.</li><li>Developed APIs for account balances, customer information, transaction details, and payment functionality using FastAPI, Pydantic, OpenAPI, SQL, MongoDB, and JWT authentication.</li><li>Designed backend components for transaction workflows, separating validation, business rules, persistence, and notification handling into maintainable Python services.</li><li>Designed containerized application solutions with Kubernetes, deployment automation, GitHub Actions, and infrastructure-as-code practices.</li><li>Implemented authentication and authorization using OAuth2, JWT, RBAC, and Azure AD to protect internal services and customer information.</li><li>Built monitoring and observability capabilities with Grafana and Prometheus, and supported production troubleshooting across transaction failures, slow queries, API errors, and deployment issues.</li><li>Worked within Agile Scrum of Scrums teams, managing sprint tasks, researching technical issues, and coordinating delivery with product, operations, and engineering teams.</li></ul>
+<h4>Contribution themes</h4>
+<div class="themes"><span>Python · Node.js · FastAPI</span><span>SQL · MongoDB · Pandas</span><span>Kubernetes · GitHub Actions</span><span>OAuth2 · JWT · Grafana</span></div>
+</article>
+<article aria-labelledby="tab-2" class="panel" hidden="" id="panel-2" role="tabpanel" tabindex="0">
+<div class="meta"><span class="chip">Healthcare</span></div>
+<h3>Hennepin Healthcare</h3>
+<p class="role">Senior Python Engineer</p>
+<p class="when">September 2020 – December 2021 · Minneapolis, Minnesota</p>
+<p class="desc">Developed clinical application services and integrations using Python, FHIR, HL7, and GCP technologies, with a focus on secure healthcare data workflows.</p>
+<h4>Responsibilities</h4>
+<ul class="resp"><li>Developed Python services for clinical applications, processing patient and encounter information through FastAPI, Django, PostgreSQL, FHIR, HL7, and REST interfaces.</li><li>Designed healthcare integration services around FHIR resources and HL7 messages, using PostgreSQL, Google Pub/Sub, and GCP Cloud Functions.</li><li>Collaborated with clinical analysts and application teams to translate patient-care workflows into backend services and integration changes.</li><li>Implemented secure authentication and authorization using OAuth2, JWT, SSO, role-based access, encryption practices, and audit logging to support HIPAA-related requirements.</li><li>Developed React.js and TypeScript interfaces and clinical dashboards integrated with REST APIs and FHIR data.</li><li>Worked with GCP services including Cloud Functions, Cloud Storage, Pub/Sub, and Cloud SQL to support application deployments and production operations.</li><li>Implemented observability using OpenTelemetry, structured Python logging, application metrics, and distributed tracing.</li><li>Built automated tests for healthcare APIs and integration workflows using PyTest, unittest, mocked services, FHIR payloads, and HL7 messages.</li><li>Contributed to application modernization by refactoring tightly coupled Python components into independently deployable services while maintaining clinical integrations.</li></ul>
+<h4>Contribution themes</h4>
+<div class="themes"><span>Python · Django · FastAPI</span><span>FHIR · HL7 · REST APIs</span><span>GCP · Pub/Sub · Cloud SQL</span><span>React · TypeScript · OpenTelemetry</span></div>
+</article>
+<article aria-labelledby="tab-3" class="panel" hidden="" id="panel-3" role="tabpanel" tabindex="0">
+<div class="meta"><span class="chip">Aviation</span></div>
+<h3>Spirit Airlines</h3>
+<p class="role">Python Developer II</p>
+<p class="when">March 2018 – August 2020 · Dania Beach, Florida</p>
+<p class="desc">Built backend and frontend application features for airline booking, passenger servicing, reservation management, and connected operational workflows.</p>
+<h4>Responsibilities</h4>
+<ul class="resp"><li>Developed Python backend services supporting flight booking and passenger workflows using Django, Flask, REST APIs, PostgreSQL, and Redis.</li><li>Supported AWS-based application environments by deploying Python services with Amazon EC2, Amazon S3, Docker, and Jenkins.</li><li>Worked with business analysts and airline operations teams to translate reservation, check-in, baggage, and passenger servicing requirements into application enhancements.</li><li>Developed React.js and JavaScript interfaces for booking, trip management, seat selection, and check-in workflows, integrating them with REST APIs.</li><li>Designed PostgreSQL data structures for passenger, itinerary, reservation, and ancillary-service information, using SQLAlchemy, indexing, and query optimization.</li><li>Implemented asynchronous processing with RabbitMQ, Redis, and Celery for notifications, reservation updates, and operational tasks.</li><li>Integrated Python services with third-party airline and payment interfaces, validating JSON payloads, handling errors, and synchronizing reservation and passenger information.</li><li>Implemented authentication and authorization using JWT, OAuth2, and role-based access, and supported monitoring and troubleshooting with AWS CloudWatch.</li><li>Designed CI/CD processes using Jenkins, Git, Docker, AWS deployment scripts, and automated testing.</li></ul>
+<h4>Contribution themes</h4>
+<div class="themes"><span>Python · Django · Flask</span><span>React · JavaScript · TypeScript</span><span>PostgreSQL · Redis · RabbitMQ</span><span>AWS · Docker · Jenkins</span></div>
+</article>
+<article aria-labelledby="tab-4" class="panel" hidden="" id="panel-4" role="tabpanel" tabindex="0">
+<div class="meta"><span class="chip">Retail</span></div>
+<h3>Costco</h3>
+<p class="role">Python Developer</p>
+<p class="when">October 2016 – February 2018 · Issaquah, Washington</p>
+<p class="desc">Developed Python and Node.js applications, APIs, and data integrations supporting retail product, inventory, customer, and order workflows.</p>
+<h4>Responsibilities</h4>
+<ul class="resp"><li>Developed Python applications supporting retail operations, using Django, MySQL, REST APIs, and object-oriented programming for product, inventory, and order workflows.</li><li>Worked with business users to translate product updates, inventory availability, orders, and reporting requirements into Python enhancements and database changes.</li><li>Implemented REST APIs using Flask, SQLAlchemy, JSON, and Node.js for internal retail applications to retrieve and update product, inventory, and order information.</li><li>Developed reusable backend components with Node.js, SQL, MySQL, and object-oriented design principles.</li><li>Worked with Microsoft Azure services for application deployments, file storage, and cloud-based processing supporting scheduled workloads.</li><li>Integrated Python applications with MySQL databases and internal REST services, exchanging product, inventory, customer, and order information.</li><li>Developed CSV and XML data integrations, validating product and inventory records before database insertion.</li><li>Wrote unit tests using unittest and mock data, and collaborated with QA and application support teams during testing and releases.</li></ul>
+<h4>Contribution themes</h4>
+<div class="themes"><span>Python · Django · Flask</span><span>Node.js · REST APIs · SQLAlchemy</span><span>MySQL · SQL · JSON</span><span>Azure · unittest</span></div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<!-- EXPERTISE -->
+<section id="expertise">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Technical Expertise</p>
+<h2>The disciplines <em>behind the work.</em></h2>
+<p>A broad engineering toolkit spanning application development, cloud platforms, data, frontend, delivery, and integration.</p>
+</div>
+<div class="ex-grid reveal">
+<article class="ex"><span class="n">01</span><h3>Backend &amp; API Engineering</h3><ul><li>Python</li><li>Django · Flask · FastAPI</li><li>REST APIs · GraphQL</li><li>SQLAlchemy · Pydantic</li><li>Microservices</li><li>Node.js</li><li>Celery · Redis · RabbitMQ</li></ul></article>
+<article class="ex"><span class="n">02</span><h3>Cloud &amp; Platform Engineering</h3><ul><li>AWS: Lambda · EC2 · S3 · RDS · EKS</li><li>Azure Functions · App Service</li><li>GCP Cloud Functions · Cloud SQL</li><li>Pub/Sub · Cloud Storage</li><li>Docker · Kubernetes · Helm</li><li>Terraform</li></ul></article>
+<article class="ex"><span class="n">03</span><h3>Data Engineering</h3><ul><li>PostgreSQL · MySQL · MongoDB</li><li>SQL · Pandas · NumPy</li><li>PySpark</li><li>AWS Glue · Azure Data Factory</li><li>ETL pipelines</li><li>Data validation · Reporting</li><li>Redshift</li></ul></article>
+<article class="ex"><span class="n">04</span><h3>Frontend Development</h3><ul><li>React · Angular · AngularJS</li><li>TypeScript · JavaScript</li><li>HTML5 · CSS3 · Bootstrap</li><li>Django Templates</li><li>Reusable UI Components</li><li>Python &amp; Node.js Integration</li></ul></article>
+<article class="ex"><span class="n">05</span><h3>DevOps, Testing &amp; Observability</h3><ul><li>Git · GitHub Actions · GitLab CI</li><li>Jenkins · Azure DevOps</li><li>CI/CD · Automated Deployments</li><li>PyTest · unittest</li><li>OpenTelemetry · CloudWatch</li><li>Azure Monitor · App Insights</li><li>Grafana · Prometheus</li></ul></article>
+<article class="ex"><span class="n">06</span><h3>Security, AI &amp; Integration</h3><ul><li>OAuth2 · JWT · SSO · RBAC</li><li>FHIR · HL7 · HIPAA-related workflows</li><li>Kafka · JSON · Third-party APIs</li><li>LangChain · LLMs · OpenAI APIs</li><li>RAG · Embeddings · Vector Search</li><li>NLP · Document Processing</li></ul></article></div>
+</div>
+</section>
+<!-- INDUSTRIES -->
+<section class="ind-sec" id="industries">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">Industry Experience</p>
+<h2>Five domains, <em>one engineering standard.</em></h2>
+<p>Each industry brings its own workflows and constraints. The fundamentals carry across all of them.</p>
+</div>
+<div class="ind-row reveal">
+<article class="ind" tabindex="0">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" viewbox="0 0 24 24"><rect height="7" rx="3.500" transform="rotate(-40 12 12)" width="19" x="2.500" y="8.500"></rect><path d="M9.500 14.500l5-5"></path></svg>
+<span class="k">Current</span>
+<h3>Pharmaceutical</h3>
+<p>Python services, data workflows, document processing, reporting, and AI-assisted information retrieval.</p>
+</article>
+<article class="ind" tabindex="0">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" viewbox="0 0 24 24"><path d="M3 9.500 12 4l9 5.500M5 10.500v7M9.500 10.500v7M14.500 10.500v7M19 10.500v7M3 20h18"></path></svg>
+<span class="k">2022 – 2024</span>
+<h3>Banking &amp; Financial Services</h3>
+<p>Digital banking APIs, account and payment workflows, transaction processing, reconciliation, and secure services.</p>
+</article>
+<article class="ind" tabindex="0">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" viewbox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z"></path></svg>
+<span class="k">2020 – 2021</span>
+<h3>Healthcare</h3>
+<p>Clinical applications, FHIR and HL7 integrations, patient data workflows, and secure healthcare interoperability.</p>
+</article>
+<article class="ind" tabindex="0">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" viewbox="0 0 24 24"><path d="M10.500 13.500 3 11l1.500-1.500 8 .5L16 6.500a2 2 0 0 1 3 3L16 13l.5 8-1.500 1.500-2.500-7.500"></path></svg>
+<span class="k">2018 – 2020</span>
+<h3>Aviation</h3>
+<p>Flight booking, passenger servicing, reservations, check-in, and customer-facing airline applications.</p>
+</article>
+<article class="ind" tabindex="0">
+<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" viewbox="0 0 24 24"><path d="M5 7h14l-1 13H6L5 7Z"></path><path d="M9 10V6a3 3 0 0 1 6 0v4"></path></svg>
+<span class="k">2016 – 2018</span>
+<h3>Retail</h3>
+<p>Product and inventory applications, order workflows, backend APIs, and retail data integrations.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- APPROACH -->
+<section id="about">
+<div class="wrap">
+<div class="sec-head reveal">
+<p class="eyebrow">About</p>
+<h2>How I approach <em>engineering.</em></h2>
+</div>
+<div class="app-grid">
+<article class="app reveal"><span class="n">i.</span><div><h3>End-to-End Engineering</h3><p>Contributing across technical design, backend and frontend implementation, testing, deployment, and production support.</p></div></article>
+<article class="app reveal" style="--d:.08s"><span class="n">ii.</span><div><h3>Secure &amp; Reliable Applications</h3><p>Applying authentication, authorization, validation, monitoring, and troubleshooting practices to enterprise applications.</p></div></article>
+<article class="app reveal"><span class="n">iii.</span><div><h3>Modernization &amp; Delivery</h3><p>Building maintainable services and supporting containerization, CI/CD, cloud deployments, and application modernization.</p></div></article>
+<article class="app reveal" style="--d:.08s"><span class="n">iv.</span><div><h3>Collaborative Technical Leadership</h3><p>Working with developers, analysts, QA, architects, and business teams through code reviews, sprint planning, and technical discussions.</p></div></article>
+</div>
+</div>
+</section>
+<!-- EDUCATION -->
+<div class="edu-sec">
+<div class="wrap edu">
+<div class="reveal"><p class="eyebrow">Education</p><h2>Academic foundation.</h2></div>
+<div class="edu-card reveal" style="--d:.1s">
+<h3>Bachelor of Engineering</h3>
+<p>Computer Science &amp; Engineering</p>
+<p class="w">PCST  |  2016</p>
+</div>
+</div>
+</div>
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="ct-head">
+<div class="reveal">
+<p class="eyebrow">Contact</p>
+<h2>Let's <em>connect.</em></h2>
+</div>
+<p class="lead reveal" style="--d:.1s">I welcome professional conversations around Python engineering, backend application development, enterprise software, and technical collaboration.</p>
+</div>
+<div class="ct-cards">
+<a aria-label="Email Me: div18patel@gmail.com" class="ct-card spot reveal" href="mailto:div18patel@gmail.com">
+<span aria-hidden="true" class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3.5 7 8.5 6 8.5-6"></path></svg></span>
+<span aria-hidden="true" class="arr"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+<span class="txt"><span class="lbl">Email Me</span><span class="val">div18patel@gmail.com</span></span>
+</a>
+<a aria-label="Call: +1 (240) 885-0812" class="ct-card spot reveal" href="tel:+12408850812" style="--d:.08s">
+<span aria-hidden="true" class="ico"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewbox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"></path></svg></span>
+<span aria-hidden="true" class="arr"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+<span class="txt"><span class="lbl">Call</span><span class="val">+1 (240) 885-0812</span></span>
+</a>
+<a aria-label="Connect on LinkedIn" class="ct-card spot reveal" href="http://www.linkedin.com/in/dkr-patel-14571a422" rel="noopener noreferrer" style="--d:.16s" target="_blank">
+<span aria-hidden="true" class="ico"><svg fill="currentColor" viewbox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.54h.06c.53-1 1.82-2.04 3.75-2.04 4 0 4.74 2.63 4.74 6.05V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.69V21h-4V9.75Z"></path></svg></span>
+<span aria-hidden="true" class="arr"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span>
+<span class="txt"><span class="lbl">Connect on LinkedIn</span><span class="val">linkedin.com/in/dkr-patel-14571a422</span></span>
+</a>
+</div>
+<div class="ct-foot reveal">
+<p class="who"><b>Divya Kumar Patel</b>Lead Python Developer</p>
+<p class="loc"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Hagerstown, Maryland, USA</p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot">
+<div><b>DIVYA KUMAR PATEL</b><p class="sub">Lead Python Developer</p><p class="sub">Hagerstown, Maryland, USA</p></div>
+<nav aria-label="Footer">
+<h4>Navigate</h4>
+<ul><li><a href="#overview">Overview</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#experience">Experience</a></li><li><a href="#industries">Industries</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+<div><h4>Elsewhere</h4><ul><li><a href="http://www.linkedin.com/in/dkr-patel-14571a422" rel="noopener noreferrer" target="_blank">LinkedIn</a></li></ul></div>
+</div>
+<p class="copy">© <span id="year">2026</span> Divya Kumar Patel. All rights reserved.</p>
+</div>
+</footer>
+<script>
+(function(){
+  // Verified experience runs from Oct 2016 (about 10 years).
+  // Change to 11 / "11+" only once earlier experience is confirmed.
+  var YEARS = 10, YEARS_LABEL = YEARS + "+";
+  document.querySelectorAll(".yrs").forEach(function(el){ el.textContent = YEARS_LABEL; });
+  var yc = document.querySelector('[data-count][data-suffix]'); if(yc) yc.setAttribute("data-count", YEARS);
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* mobile menu */
+  var btn = document.getElementById("menuBtn"), nav = document.getElementById("navLinks");
+  function setMenu(o){ nav.classList.toggle("open",o); btn.setAttribute("aria-expanded",o); btn.setAttribute("aria-label",o?"Close menu":"Open menu"); }
+  btn.addEventListener("click",function(){ setMenu(!nav.classList.contains("open")); });
+  nav.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",function(){ setMenu(false); }); });
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") setMenu(false); });
+
+  /* reveal + count-up + path */
+  var cnt = function(el){
+    var end = parseFloat(el.getAttribute("data-count")), suf = el.getAttribute("data-suffix") || "";
+    if(reduce){ el.textContent = end + suf; return; }
+    var t0 = null, dur = 1400;
+    function f(t){ if(!t0) t0 = t; var p = Math.min((t-t0)/dur,1), e = 1-Math.pow(1-p,3);
+      el.textContent = Math.round(end*e) + suf; if(p<1) requestAnimationFrame(f); }
+    el.textContent = "0" + suf; requestAnimationFrame(f);
+  };
+  var targets = document.querySelectorAll(".reveal, .path");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){
+        if(!en.isIntersecting) return;
+        en.target.classList.add("in");
+        en.target.querySelectorAll(".cnt").forEach(cnt);
+        io.unobserve(en.target);
+      });
+    },{threshold:.12,rootMargin:"0px 0px -40px 0px"});
+    targets.forEach(function(t){ io.observe(t); });
+  } else {
+    targets.forEach(function(t){ t.classList.add("in"); t.querySelectorAll(".cnt").forEach(cnt); });
+  }
+
+  /* spotlight */
+  document.querySelectorAll(".spot").forEach(function(el){
+    el.addEventListener("mousemove",function(e){
+      var r = el.getBoundingClientRect();
+      el.style.setProperty("--mx",(e.clientX-r.left)+"px");
+      el.style.setProperty("--my",(e.clientY-r.top)+"px");
+    });
+  });
+
+  /* tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".panel"));
+  function select(i,focus){
+    tabs.forEach(function(t,k){ var on = k===i; t.setAttribute("aria-selected",on); t.tabIndex = on?0:-1; });
+    panels.forEach(function(p,k){ p.hidden = k!==i; });
+    if(focus) tabs[i].focus();
+    var box = tabs[i]; if(box.scrollIntoView && window.innerWidth<=980){ box.scrollIntoView({block:"nearest",inline:"center",behavior:reduce?"auto":"smooth"}); }
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener("click",function(){ select(i); });
+    t.addEventListener("keydown",function(e){
+      var n = tabs.length, k = null;
+      if(e.key==="ArrowDown"||e.key==="ArrowRight") k=(i+1)%n;
+      else if(e.key==="ArrowUp"||e.key==="ArrowLeft") k=(i-1+n)%n;
+      else if(e.key==="Home") k=0; else if(e.key==="End") k=n-1;
+      if(k!==null){ e.preventDefault(); select(k,true); }
+    });
+  });
+
+  /* scroll: progress, header shadow, active link */
+  var prog = document.getElementById("progress"), hdr = document.getElementById("siteHeader");
+  var links = Array.prototype.slice.call(document.querySelectorAll(".nav-links a.l")), map = {};
+  links.forEach(function(a){ map[a.getAttribute("href").slice(1)] = a; });
+  var secs = ["overview","expertise","experience","industries","about","contact"].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var ticking = false;
+  function onScroll(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    prog.style.transform = "scaleX(" + (h>0 ? Math.min(window.scrollY/h,1) : 0) + ")";
+    hdr.classList.toggle("scrolled", window.scrollY>8);
+    var y = window.scrollY + 140, cur = null;
+    secs.forEach(function(s){ if(s.offsetTop <= y) cur = s.id; });
+    links.forEach(function(a){ a.classList.remove("active"); a.removeAttribute("aria-current"); });
+    if(cur && map[cur]){ map[cur].classList.add("active"); map[cur].setAttribute("aria-current","true"); }
+    ticking = false;
+  }
+  window.addEventListener("scroll",function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } },{passive:true});
+  window.addEventListener("resize",onScroll);
+  onScroll();
+})();
+</script>
+</body>
+</html>
